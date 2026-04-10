@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "VRDesires",
+    "description": "",
+    "home_page_url": "https://vrdesires.com",
+    "feed_url": "https://vrdesires.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "VRDesires Editorial"
+    },
+    "items": [
+        {
+            "id": "https://vrdesires.com/virtual-worlds-xr-culture-and-immersive-experiences.html",
+            "url": "https://vrdesires.com/virtual-worlds-xr-culture-and-immersive-experiences.html",
+            "title": "Virtual Worlds, XR Culture &amp; Immersive Experiences",
+            "summary": "Explore practical guides to virtual worlds, immersive experiences, XR software, and the technologies shaping digital presence and interaction. VRDesires covers virtual reality culture, immersive software, digital environments, and practical insights into the hardware, platforms, and systems behind modern XR experiences. ## What VRDesires covers **Virtual&hellip;",
+            "content_html": "<p>Explore practical guides to virtual worlds, immersive experiences, XR software, and the technologies shaping digital presence and interaction.<br><br>VRDesires covers virtual reality culture, immersive software, digital environments, and practical insights into the hardware, platforms, and systems behind modern XR experiences.<br><br>## What VRDesires covers<br><br>**Virtual Worlds**<br>Social VR, persistent digital spaces, immersive environments, and the platforms shaping online presence in 3D space.<br><br>**XR Culture**<br>The people, products, ideas, and trends driving virtual reality, mixed reality, and immersive digital lifestyles.<br><br>**Immersive Experiences**<br>Headsets, apps, interfaces, creative tools, and the software layers behind compelling virtual experiences.<br><br>**Digital Presence**<br>Avatars, identity, interaction, spatial interfaces, and the technologies that make virtual presence feel real.<br><br>**Technology**<br>Hardware, runtimes, rendering systems, and technical workflows that support the next generation of immersive computing.<br><br>Read more</p>",
+            "author": {
+                "name": "VRDesires Editorial"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-04-10T22:00:27+02:00",
+            "date_modified": "2026-04-10T22:00:27+02:00"
+        }
+    ]
+}
